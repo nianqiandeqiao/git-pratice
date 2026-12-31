@@ -1,0 +1,54 @@
+[33mcommit bacfa70693a4f75ab89cda51575c7547fbddd6df[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 13:36:28 2026 +0800
+
+    bad commit
+
+[33mcommit f0a0894df1b85e89d91a69fc39ec329da62d98f5[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 473df80 57081d5
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 13:18:19 2026 +0800
+
+    resolve merage conflict in idea.txt
+
+[33mcommit 473df80695ac4b299ef541e0a7d0cd3ff92bb261[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 13:14:27 2026 +0800
+
+    change idea.txt on main
+
+[33mcommit 57081d5e6fd4099e34b5a94d502826838c14e1fb[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 13:09:24 2026 +0800
+
+    change idea.txt on branch-a
+
+[33mcommit 57948ca06c912ef19ebf565e4ebca6fc3cbb32b6[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 12:08:22 2026 +0800
+
+    add idea.txt and idea1.txt on feature-test
+
+[33mcommit 384dcea0d4c2fc82837911d784a1005a2ab1160e[m
+Author: confidence <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 11:44:12 2026 +0800
+
+    Update section headers in README.md to use H2
+
+[33mcommit ba4802f6eae9a32b1c686eb1d2e3ccb3f514281e[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Thu Dec 31 11:32:07 2026 +0800
+
+    update README with Day 1 note
+
+[33mcommit 4d04b781ed7f02d3414e84bd2ab11516d2f1dc6a[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Wed Dec 30 22:58:52 2026 +0800
+
+    Second change
+
+[33mcommit 2f5138efee9c5e1b5790fcfe54cfa7f8ef9dc55a[m
+Author: qiaogeneral <zjdzzqsq@foxmail.com>
+Date:   Wed Dec 30 22:37:19 2026 +0800
+
+    first commit : add README
